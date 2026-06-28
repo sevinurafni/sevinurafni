@@ -14,3 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm building my journey toward research in **AI, Computer Vision, and Autonomous Agricultural Systems**.
+
+This GitHub is where I document my learning through projects, experiments, and research.
+
+🌾 **Current Focus**
+
+* Python
+* Software Engineering
+* Simulation
+* AI for Agriculture
+
+📚 I share my learning through:
+
+* GitHub Projects
+* Medium articles
+* Research notes
+
+Welcome to my journey! 🌱
