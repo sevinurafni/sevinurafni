@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm building my journey toward research in **AI, Computer Vision, and Autonomous Agricultural Systems**.
 
 This GitHub is where I document my learning through projects, experiments, and research.
 
